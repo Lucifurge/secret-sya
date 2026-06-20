@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sheilly ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff0844,#ff5e62,#ff9a9e);
+    overflow-x:hidden;
+    color:white;
+}
+
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.heart{
+    position:absolute;
+    color:rgba(255,255,255,0.3);
+    animation:float 12s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+    10%{opacity:1;}
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:6rem;
+    text-shadow:0 0 30px rgba(255,255,255,.5);
+}
+
+.hero h2{
+    font-size:2rem;
+    margin:20px 0;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:30px;
+    padding:40px;
+    margin:30px 0;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.love-btn{
+    margin-top:40px;
+    background:white;
+    color:#ff3366;
+    border:none;
+    padding:18px 40px;
+    border-radius:50px;
+    font-size:1.2rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.love-btn:hover{
+    transform:scale(1.1);
+}
+
+#secret{
+    display:none;
+    margin-top:30px;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    font-size:1rem;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:4rem;
+    }
+
+    .hero h2{
+        font-size:1.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>Sheilly ❤️</h1>
+        <h2>I Love You So, So Much</h2>
+
+        <button class="love-btn" onclick="showMessage()">
+            Click Me ❤️
+        </button>
+
+        <div id="secret">
+            <h2>Forever and Always 💖</h2>
+            <p>
+                Sheilly, thank you for being such a beautiful part of my life.
+                Every day with you is a blessing from God.
+                Your smile brightens my darkest days, and your love gives me strength.
+                No matter what happens, I want you to know this:
+            </p>
+
+            <h1 style="font-family:'Great Vibes';font-size:4rem;margin-top:20px;">
+                I Love You More Than Words Can Ever Say ❤️
+            </h1>
+        </div>
+    </section>
+
+    <div class="card">
+        <h3>💌 My Love Letter</h3>
+        <p>
+            Dear Sheilly,<br><br>
+
+            From the moment you came into my life, everything became brighter.
+            You are precious, beautiful, caring, and truly special to me.
+            I thank God for you every single day.
+            Thank you for your kindness, your laughter, and for simply being you.
+            I promise to cherish you, support you, pray for you, and love you with all my heart.
+            <br><br>
+            Love always,<br>
+            <strong>Rhapnel ❤️</strong>
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    Made with ❤️ for Sheilly
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("secret").style.display="block";
+}
+
+const heartsContainer = document.getElementById("hearts");
+
+for(let i=0;i<40;i++){
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"%";
+    heart.style.fontSize=(Math.random()*30+20)+"px";
+    heart.style.animationDuration=(Math.random()*8+8)+"s";
+    heart.style.animationDelay=Math.random()*5+"s";
+    heartsContainer.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
